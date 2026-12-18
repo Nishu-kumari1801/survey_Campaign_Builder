@@ -10,8 +10,8 @@ React 18 (JavaScript) · Vite 5 · plain CSS · lottie-react (Lottie playback)
 ## Setup
 ```bash
 npm install
-npm run dev      # http://localhost:5173
-npm run build    # production build in dist/
+npm run dev      
+npm run build    
 ```
 
 ## Features
@@ -19,7 +19,7 @@ npm run build    # production build in dist/
 - **Styling:** appearance (colors, 4-corner radius, delay, backdrop), question title and subtitle, option list (radio / checkbox / filled / alternative layouts, height, spacing, radius), selected, unselected and comment styles, CTA button, cross button (4 presets, custom icon upload, colors, size, margins) and the full Thank You page styling.
 - **Preview:** questions, options, comments, CTA, cross button, thank-you page, uploaded media, every style, working logic navigation, a delay "Replay" button.
 
-## How it works (short)
+## How it works 
 1. `App.jsx` keeps one `config` object (`content` + `style`) in state.
 2. `ContentTab` and `StylingTab` change it using `updateConfig(path, value)`.
 3. `Preview` reads the same `config`, so every change shows instantly.
