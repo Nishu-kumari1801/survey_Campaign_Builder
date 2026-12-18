@@ -81,6 +81,6 @@ survey-campaign-builder/
 ```
 
 ## Deployment
-Deployed on Vercel. Push the repo to GitHub, import it in Vercel (Framework: Vite, build command `npm run build`, output directory `dist`), and every push redeploys automatically.
+Deployed on Vercel.
 
 **Live link:** [https://survey-campaign-builder-blush.vercel.app/]
