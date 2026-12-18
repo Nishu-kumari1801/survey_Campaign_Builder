@@ -16,7 +16,7 @@ A React + Vite web app to design a survey campaign from **Content** and **Stylin
 Requires Node.js 18 or higher.
 
 ```bash
-git clone https://github.com/your-username/survey-campaign-builder.git
+git clone https://github.com/Nishu-kumari1801/survey-campaign-builder.git
 cd survey-campaign-builder
 npm install
 npm run dev        # open http://localhost:5173
